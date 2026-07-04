@@ -26,6 +26,9 @@ teaching and learning the institution, not scrambling.
       - "How is teaching evaluated here — observations, student evals, portfolio?"
       - "What service expectations do first-years have?"
       - "Who should I get to know?"
+      - "What's the path from year one to the full 12-credit load — and how
+        are schedules and preps assigned?" (Batched sections and repeat
+        preps are worth asking for by name.)
 - [ ] Write everything down in `career/annual-review-prep.md` the same day.
 
 ## People (your real onboarding)

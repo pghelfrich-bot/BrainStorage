@@ -8,6 +8,11 @@
 **My protected load:** _(write it down — a line you haven't written is a
 line you'll cross)_
 
+Year-one trap to watch: you have a 1.5-credit course release this year.
+If someone frames a service ask as "since you have the lighter load…",
+that's the release being spent for you. It's for onboarding, not for
+absorbing extra committees.
+
 ## The decision rule for new requests
 
 1. Never answer in the room. *"Let me check my commitments and get back to

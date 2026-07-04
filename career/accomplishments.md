@@ -23,7 +23,7 @@ log it — pruning is easy, remembering is not.
 ### Service & citizenship
 -
 
-### Scholarship / professional development
+### Professional development / scholarship
 -
 
 ### Students & advising
@@ -37,7 +37,7 @@ log it — pruning is easy, remembering is not.
 ### Service & citizenship
 -
 
-### Scholarship / professional development
+### Professional development / scholarship
 -
 
 ### Students & advising

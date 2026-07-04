@@ -38,6 +38,11 @@ goal: impressing everyone, fixing the department, teaching perfect courses.
   referral process *before* you need it urgently.
 - If you're drowning: cut grading granularity, not sleep. Rubrics, audio
   feedback, spot-grading. No one is checking your comment word-counts.
+  At a 4-course load, every grading decision is a ×4 decision — a policy
+  that costs one extra hour per course per week costs you a workday.
+- Batch ruthlessly across sections: shared rubrics, shared announcement
+  templates, one grading block per assignment across all sections rather
+  than course-by-course.
 
 ## Weeks 10–15: Descent and landing
 

@@ -3,6 +3,22 @@
 Your first year as full-time faculty, compressed to one page. Details for each
 phase live in the numbered files in this folder.
 
+## Your situation, named
+
+- **No tenure system; uniform permanent status.** This is a real advantage:
+  no tenure clock, no up-or-out anxiety, no pressure to perform research
+  productivity. The flip side: **annual review is the whole evaluation
+  game**, so the accomplishments log and review-criteria homework below
+  matter just as much — they're just lower-stakes to get right.
+- **12 credits/semester is a heavy teaching load** (~4 courses). At this
+  volume, prep caps and grading efficiency aren't productivity tips —
+  they're the difference between a sustainable career and a burnout spiral.
+  Design every course system asking "can I do this ×4, every week?"
+- **Your 10.5-credit first year is a 1.5-credit gift.** Spend it on
+  purpose: learning the institution, building relationships, setting up
+  systems. The classic failure mode is letting the release get silently
+  eaten by saying yes to extra service "since you have the lighter load."
+
 ## The one-sentence version of each phase
 
 | When | File | Theme |
@@ -23,8 +39,9 @@ phase live in the numbered files in this folder.
 2. **Don't over-prep courses.** You've taught before; your materials are
    good enough to start. Cap prep at a fixed number of hours per class
    session and spend the surplus on relationships and learning the
-   institution. A B+ course you can sustain beats an A+ course that burns
-   you out by week eight.
+   institution. A B+ course you can sustain across four sections beats an
+   A+ course that burns you out by week eight — at 12 credits, this rule
+   is load-bearing.
 
 3. **Log accomplishments as they happen.** `career/accomplishments.md`.
    Two minutes now saves a panicked archaeology dig in spring.

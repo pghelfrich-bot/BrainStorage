@@ -11,6 +11,17 @@ and build the record they'll need at annual review time.
   don't explain basic pedagogy unprompted. The genuinely new terrain is:
   service load, advising, institutional culture, longer-horizon career
   building, and annual review.
+- The institution is teaching-focused with **no tenure system** — all
+  faculty hold the same permanent status, and the professor is at peace
+  with that. There is no tenure clock or up-or-out pressure; annual review
+  is the evaluation mechanism. Don't frame advice around tenure strategy
+  or research productivity.
+- **Teaching load: 12 credits/semester standard; 10.5 in year one** (a
+  course release). That's ~4 courses a term. Implications: grading and
+  prep efficiency are survival-level concerns, not optimizations; schedule
+  shape (number of distinct preps, section batching) matters enormously;
+  and the year-one release should be protected for onboarding and learning
+  the institution, not silently absorbed by service.
 - First-years are prime targets for service over-commitment. When they
   mention a new request, check `service/commitments.md` and the roadmap's
   guidance on saying no before cheering them on.

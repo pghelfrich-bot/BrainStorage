@@ -45,6 +45,15 @@ This is the term's headline event. You've been feeding
 - [ ] Spring is often when fall schedules, committee assignments, and
       development funds get decided. Ask your chair in February what
       decisions are coming and what input you can have.
+- [ ] **Advocate for schedule shape, not just schedule content.** At 12
+      credits, the difference between four courses with two distinct preps
+      (batched sections) and four with four preps is enormous. Ask for
+      repeat courses and consolidated sections for year two — chairs often
+      can accommodate this, but only for people who ask early.
+- [ ] Note: year two is your first at the full 12-credit load. Whatever
+      systems felt tight at 10.5 will be tighter — spring is the time to
+      identify which course systems (grading schemes, assignment counts)
+      need simplifying before you scale up.
 - [ ] Apply for one professional development opportunity (conference,
       teaching institute, internal grant). Small is fine; it's a line for
       next year's review and a signal of trajectory.
